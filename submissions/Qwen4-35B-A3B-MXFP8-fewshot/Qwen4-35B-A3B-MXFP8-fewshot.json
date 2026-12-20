@@ -1,0 +1,189 @@
+{
+    "repo_link": "https://github.com/sjoelund/superlim-eval",
+    "model": {
+        "model_name": "Qwen/Qwen4-35B-A3B (MXFP8 weights; few-shot prompting, reasoning effort low)",
+        "model_type": "Decoder",
+        "number_params": 35000000000,
+        "data_size": null
+    },
+    "tasks": {
+        "absabank-imm": {
+            "dev": {
+                "N": 487,
+                "alpha": 0.5886776950054191,
+                "spearmanr": 0.6036837687651043,
+                "pearsonr": 0.598102746675718
+            },
+            "test": {
+                "N": 487,
+                "alpha": 0.581534088531106,
+                "spearmanr": 0.6123072125624361,
+                "pearsonr": 0.5979127981175754
+            }
+        },
+        "argumentation-sentences": {
+            "dev": {
+                "N": 750,
+                "alpha": 0.6369274731255953,
+                "accuracy": 0.7626666666666667,
+                "f1": 0.7632243676603433
+            },
+            "test": {
+                "N": 1065,
+                "alpha": 0.6719658278143928,
+                "accuracy": 0.7830985915492957,
+                "f1": 0.7852123432355919
+            }
+        },
+        "dalaj-ged-superlim": {
+            "dev": {
+                "N": 4702,
+                "alpha": 0.6248094674699857,
+                "accuracy": 0.8126329221607826,
+                "f1": 0.8123847831589783
+            },
+            "test": {
+                "N": 4371,
+                "alpha": 0.6471539982088879,
+                "accuracy": 0.8236101578586136,
+                "f1": 0.8235568157157132
+            }
+        },
+        "supersim-superlim-relatedness": {
+            "test": {
+                "N": 1229,
+                "alpha": 0.8196857043561386,
+                "spearmanr": 0.8541384198264114,
+                "pearsonr": 0.8574409424865133
+            }
+        },
+        "supersim-superlim-similarity": {
+            "test": {
+                "N": 1229,
+                "alpha": 0.7818164325212029,
+                "spearmanr": 0.8314061928250656,
+                "pearsonr": 0.8645255503712478
+            }
+        },
+        "sweanalogy": {
+            "test": {
+                "N": 18593,
+                "accuracy": 0.9003388371967945,
+                "pseudoalpha": 0.9003388371967945
+            }
+        },
+        "swediagnostics": {
+            "test": {
+                "N": 1104,
+                "alpha": 0.7011066723833829,
+                "accuracy": 0.8088768115942029,
+                "f1": 0.8049660415332207
+            }
+        },
+        "swedn": {
+            "dev": {
+                "rouge1": null,
+                "rouge2": null,
+                "rougeL": null,
+                "bleu": null,
+                "translation_length": null,
+                "reference_length": null,
+                "accuracy": null
+            },
+            "test": {
+                "rouge1": null,
+                "rouge2": null,
+                "rougeL": null,
+                "bleu": null,
+                "translation_length": null,
+                "reference_length": null,
+                "accuracy": null
+            }
+        },
+        "swefaq": {
+            "dev": {
+                "N": 110,
+                "accuracy": 0.9454545454545454,
+                "pseudoalpha": 0.9423898781630741
+            },
+            "test": {
+                "N": 109,
+                "accuracy": 0.9357798165137615,
+                "pseudoalpha": 0.9321715690910811
+            }
+        },
+        "swenli": {
+            "dev": {
+                "N": 9815,
+                "alpha": 0.6910608091449657,
+                "accuracy": 0.7949057564951605,
+                "f1": 0.7989249180773695
+            },
+            "test": {
+                "N": 305,
+                "alpha": 0.6921681731684111,
+                "accuracy": 0.8327868852459016,
+                "f1": 0.7986200486200487
+            }
+        },
+        "sweparaphrase": {
+            "dev": {
+                "N": 1499,
+                "alpha": 0.8865911873465291,
+                "spearmanr": 0.9019759244466331,
+                "pearsonr": 0.8961984584819365
+            },
+            "test": {
+                "N": 1378,
+                "alpha": 0.8748638374151516,
+                "spearmanr": 0.8776371546316932,
+                "pearsonr": 0.8809843290167255
+            }
+        },
+        "swesat-synonyms": {
+            "test": {
+                "N": 739,
+                "accuracy": 0.9336941813261164,
+                "pseudoalpha": 0.9171177266576455
+            }
+        },
+        "swewic": {
+            "dev": {
+                "N": 500,
+                "alpha": 0.6499945634446016,
+                "accuracy": 0.826,
+                "f1": 0.8248221038261269
+            },
+            "test": {
+                "N": 1000,
+                "alpha": 0.6726042689243488,
+                "accuracy": 0.837,
+                "f1": 0.8362202445844666
+            }
+        },
+        "swewinogender": {
+            "test": {
+                "N": 624,
+                "alpha": 0.2920821239542428,
+                "parity": 0.22916666666666666,
+                "accuracy": 0.5737179487179487,
+                "f1": 0.42222543910442
+            }
+        },
+        "swewinograd": {
+            "dev": {
+                "N": 135,
+                "alpha": 0.9087929475587704,
+                "accuracy": 0.9555555555555556,
+                "f1": 0.9542269439421338
+            },
+            "test": {
+                "N": 140,
+                "alpha": 0.8662191321026133,
+                "accuracy": 0.9428571428571428,
+                "f1": 0.9328698153919923
+            }
+        }
+    },
+    "model_card": "Few-shot prompting, no fine-tuning. Swedish instruction plus 1-6 solved examples from each task's training split (fixed seed 2026), then the item; the model answers with a label, number, letter or word. Model id 'qwen4-35b-mxfp8-low' on an OpenAI-compatible server (Basalt v0.9.0, 8-bit KV cache): reasoning effort low, temperature 0.0, at most 8192 completion tokens. SweDN not run (withdrawn from SuperLim)."
+}
